@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plataforma Tia Silvinha</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+    text-align: center;
+}
+.container {
+    padding: 20px;
+}
+h1 {
+    color: #e91e63;
+}
+button {
+    width: 90%;
+    max-width: 300px;
+    padding: 15px;
+    margin: 10px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    background: #e91e63;
+    color: white;
+}
+.hidden {
+    display: none;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎓 Tia Silvinha</h1>
+
+<div id="menu">
+    <button onclick="abrir('portugues')">📘 Português</button>
+    <button onclick="abrir('matematica')">➕ Matemática</button>
+</div>
+
+<div id="portugues" class="hidden card">
+    <h2>📘 Português</h2>
+    <button onclick="alert('Leitura em breve')">Leitura</button>
+    <button onclick="voltar()">⬅️ Voltar</button>
+</div>
+
+<div id="matematica" class="hidden card">
+    <h2>➕ Matemática</h2>
+    <button onclick="alert('Soma em breve')">Soma</button>
+    <button onclick="alert('Subtração em breve')">Subtração</button>
+    <button onclick="alert('Multiplicação em breve')">Multiplicação</button>
+    <button onclick="alert('Problemas em breve')">Problemas</button>
+    <button onclick="voltar()">⬅️ Voltar</button>
+</div>
+
+</div>
+
+<script>
+function abrir(secao){
+    document.getElementById("menu").style.display = "none";
+    document.getElementById(secao).style.display = "block";
+}
+
+function voltar(){
+    document.getElementById("menu").style.display = "block";
+    document.getElementById("portugues").style.display = "none";
+    document.getElementById("matematica").style.display = "none";
+}
+</script>
+
+</body>
+</html>
